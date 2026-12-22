@@ -1,0 +1,309 @@
+>> caseExponentialReliability
+PartUsage caseExponentialReliability (dcc32688-b704-4802-b9dc-690398acb04d)
+    lambda = 0.0
+    t = 1000.0
+    computed = 0.9802
+    expected = 0.9802
+    tolerancePPT = 1.0
+    errorPPT = 0.0002
+    passed = true
+    computedText = 0.9801986733067553
+
+>> caseExponentialFailureProbability
+PartUsage caseExponentialFailureProbability (756b11e8-497e-4393-97b1-cc63f772fb25)
+    lambda = 0.0
+    t = 1000.0
+    computed = 0.0198
+    expected = 0.0198
+    tolerancePPT = 1.0
+    errorPPT = 0.0024
+    passed = true
+    computedText = 0.019801326693244747
+
+>> caseExponentialFailureProbabilitySmallLambdaT
+PartUsage caseExponentialFailureProbabilitySmallLambdaT (57dba935-4226-4103-813a-75408390cc17)
+    lambda = 0.0
+    t = 1.5
+    computed = 0.0
+    expected = 0.0
+    tolerancePPT = 1.0
+    errorPPT = 0.0018
+    passed = true
+    computedText = 1.4999988750005625E-6
+
+>> caseMTBFFromRate
+PartUsage caseMTBFFromRate (fdd1d023-5cb1-47c6-b882-3f3b27f3a65e)
+    lambda = 0.0
+    computed = 50000.0
+    expected = 50000.0
+    tolerancePPT = 1.0
+    errorPPT = -0.0001
+    passed = true
+    computedText = 49999.99999999999
+
+>> caseSteadyStateAvailability
+PartUsage caseSteadyStateAvailability (1b96472d-3f31-4235-9a4c-6d31f657e37c)
+    mtbf = 1000.0
+    mttr = 10.0
+    computed = 0.9901
+    expected = 0.9901
+    tolerancePPT = 1.0
+    errorPPT = 0.0002
+    passed = true
+    computedText = 0.9900990099009901
+
+>> caseProbabilityPerHour
+PartUsage caseProbabilityPerHour (dcc26186-d5ba-48e3-8ab1-c4e8bb8b458f)
+    q = 0.0
+    t = 1.5
+    computed = 0.0
+    expected = 0.0
+    tolerancePPT = 1.0
+    errorPPT = 0.0
+    passed = true
+    computedText = 1.0E-6
+
+>> caseOneMinusExpOfNegativeAtSwitch
+PartUsage caseOneMinusExpOfNegativeAtSwitch (f547d6d7-aab3-4842-b7d8-cfb33673bac8)
+    x = 0.001
+    computed = 0.001
+    expected = 0.001
+    tolerancePPT = 1.0
+    errorPPT = -0.0004
+    passed = true
+    computedText = 9.985011656256746E-4
+
+>> caseWeibullReliability
+PartUsage caseWeibullReliability (fc2b08f2-ecc0-4d41-9f73-ef4ba3520b9f)
+    t = 1000.0
+    eta = 10000.0
+    beta = 1.5
+    computed = 0.9689
+    expected = 0.9689
+    tolerancePPT = 1.0
+    errorPPT = 0.0004
+    passed = true
+    computedText = 0.9688719943400754
+
+>> caseWeibullFailureProbabilityTiny
+PartUsage caseWeibullFailureProbabilityTiny (a682beaa-0c11-4aef-b78b-01113ad4185d)
+    t = 1.5
+    eta = 1000000.0
+    beta = 3.0
+    computed = 0.0
+    expected = 0.0
+    tolerancePPT = 1.0
+    errorPPT = 0.0
+    passed = true
+    computedText = 3.375E-18
+
+>> caseWeibullMeanLife
+PartUsage caseWeibullMeanLife (f6c9392a-c870-49c6-b61e-f7d876cff9e2)
+    eta = 1000.0
+    beta = 2.0
+    computed = 886.2269
+    expected = 886.2269
+    tolerancePPT = 1.0
+    errorPPT = 0.0
+    passed = true
+    computedText = 886.226925452758
+
+>> caseSeriesReliability
+PartUsage caseSeriesReliability (7aece6ae-d819-4c60-a84e-2eafd8d26316)
+    r = 0.99,0.98,0.97
+    computed = 0.9411
+    expected = 0.9411
+    tolerancePPT = 1.0
+    errorPPT = -0.0001
+    passed = true
+    computedText = 0.9410939999999999
+
+>> caseSeriesFailureProbability
+PartUsage caseSeriesFailureProbability (7bfaee10-f338-4d6a-9f7f-ae20d0744a77)
+    q = 0.001,0.002,0.003
+    computed = 0.006
+    expected = 0.006
+    tolerancePPT = 1.0
+    errorPPT = 0.0
+    passed = true
+    computedText = 0.005989006
+
+>> caseParallelReliability
+PartUsage caseParallelReliability (7b4242c2-1b1e-476d-82d6-06cb3301d309)
+    r = 0.9,0.8,0.7
+    computed = 0.994
+    expected = 0.994
+    tolerancePPT = 1.0
+    errorPPT = 0.0
+    passed = true
+    computedText = 0.994
+
+>> caseParallelFailureProbability
+PartUsage caseParallelFailureProbability (b2bfb828-620a-428c-bbe6-c2c5e7b0ec6b)
+    q = 0.001,0.002,0.003
+    computed = 0.0
+    expected = 0.0
+    tolerancePPT = 1.0
+    errorPPT = 0.0
+    passed = true
+    computedText = 6.0E-9
+
+>> caseKOutOfNReliability
+PartUsage caseKOutOfNReliability (fbd1af68-afb3-4139-9b9e-d0df5eed101e)
+    k = 2
+    n = 3
+    q = 0.01
+    computed = 0.9997
+    expected = 0.9997
+    tolerancePPT = 1.0
+    errorPPT = 0.0
+    passed = true
+    computedText = 0.999702
+
+>> caseKOutOfNFailureProbabilitySmall
+PartUsage caseKOutOfNFailureProbabilitySmall (f18ab206-dca2-4e0c-819e-1ac0d5864144)
+    k = 2
+    n = 3
+    q = 0.0
+    computed = 0.0
+    expected = 0.0
+    tolerancePPT = 1.0
+    errorPPT = 0.0
+    passed = true
+    computedText = 2.999998E-12
+
+>> caseKOutOfNStructureFailureProbability
+PartUsage caseKOutOfNStructureFailureProbability (6c12d915-2d7a-404c-b82e-2670ceddc78a)
+    rbd = PartUsage rbd (f369e95e-e9ab-4457-b061-d33d1a4a6ebb)
+    computed = 0.0003
+    expected = 0.0003
+    tolerancePPT = 1.0
+    errorPPT = -0.0101
+    passed = true
+    computedText = 2.9504717675044403E-4
+
+>> caseNestedStructureFailureProbability
+PartUsage caseNestedStructureFailureProbability (0cfa30ff-bdb7-4245-8e82-d57767c45873)
+    rbd = PartUsage rbd (58140832-0fb3-494e-8eec-7363fda02e4b)
+    computed = 0.0
+    expected = 0.0
+    tolerancePPT = 1.0
+    errorPPT = -0.0012
+    passed = true
+    computedText = 2.4981257808596667E-10
+
+>> caseNestedStructureExposureTime
+PartUsage caseNestedStructureExposureTime (7f444f2a-ecf1-4069-b223-b1d346795140)
+    rbd = PartUsage rbd (b4581ea5-a6ea-4ab7-a15a-4987c1ef34d1)
+    computed = 500.0
+    expected = 500.0
+    tolerancePPT = 1.0
+    errorPPT = 0.0
+    passed = true
+    computedText = 500.0
+
+>> caseRestorableSeriesAvailability
+PartUsage caseRestorableSeriesAvailability (77fa8ee0-76d2-402b-926b-9894be8d62fc)
+    rbd = PartUsage rbd (379cc978-efd8-4829-9497-d332a1168bf4)
+    computed = 0.9803
+    expected = 0.9803
+    tolerancePPT = 1.0
+    errorPPT = -0.0002
+    passed = true
+    computedText = 0.9802960494069208
+
+>> stayStowed
+PartUsage stayStowed (d290dc9d-f65f-4a1d-8b12-ea314fe0b8b5)
+    sleeveA = PartUsage sleeveA (288d7bd5-5280-40a2-85a6-3d51830f85e2)
+    sleeveB = PartUsage sleeveB (285423ce-e165-40f6-a0e7-5386ce53fa1b)
+    members = PartUsage sleeveA (288d7bd5-5280-40a2-85a6-3d51830f85e2),PartUsage sleeveB (285423ce-e165-40f6-a0e7-5386ce53fa1b)
+    failureProbability = 0.0
+    failureProbabilityText = 4.2187104494263916E-16
+    exposureTime = 1.5
+    perFlightHourText = 2.8124736329509277E-16
+    meetsIADBudget = true
+    reliability = 1.0
+    basicFailureRate = 0.0001
+    basicMTBF = 20000.0
+
+>> stayStowedTwoLayer
+PartUsage stayStowedTwoLayer (0ca95741-cc09-46f8-a193-2f43e6ef6abb)
+    sleeveA = PartUsage sleeveA (027f08f6-6e3b-411d-bd5c-5455037d5820)
+    sleeveB = PartUsage sleeveB (d444f43f-3f49-414b-8614-2326965c7a13)
+    members = PartUsage sleeveA (027f08f6-6e3b-411d-bd5c-5455037d5820),PartUsage sleeveB (d444f43f-3f49-414b-8614-2326965c7a13)
+    failureProbability = 0.0
+    failureProbabilityText = 1.124991562505274E-10
+    exposureTime = 1.5
+    perFlightHourText = 7.499943750035159E-11
+    meetsIADBudget = true
+    reliability = 1.0
+    basicFailureRate = 0.0
+    basicMTBF = 25000.0
+
+>> stayStowedSeriesOnly
+PartUsage stayStowedSeriesOnly (ee081345-1287-4c3a-a900-89541115d3be)
+    sleeveA = PartUsage sleeveA (e1934f2e-43fb-49af-8fa0-f94bbab2294d)
+    sleeveB = PartUsage sleeveB (8b3312d4-655f-4243-8a09-0fad822c6001)
+    members = PartUsage sleeveA (e1934f2e-43fb-49af-8fa0-f94bbab2294d),PartUsage sleeveB (8b3312d4-655f-4243-8a09-0fad822c6001)
+    failureProbability = 0.0
+    failureProbabilityText = 3.7499296883788984E-5
+    exposureTime = 1.5
+    perFlightHourText = 2.4999531255859324E-5
+    meetsIADBudget = false
+    reliability = 1.0
+    basicFailureRate = 0.0001
+    basicMTBF = 20000.0
+
+>> stayStowedAnalysis = 0.0
+
+>> stayStowedVerification = pass
+
+>> seriesOnlyVerification = fail
+
+>> stayStowedAgainstHandCalc = pass
+
+>> lockLayerTrade = PartUsage stayStowed (d290dc9d-f65f-4a1d-8b12-ea314fe0b8b5)
+    sleeveA = PartUsage sleeveA (288d7bd5-5280-40a2-85a6-3d51830f85e2)
+    sleeveB = PartUsage sleeveB (285423ce-e165-40f6-a0e7-5386ce53fa1b)
+    members = PartUsage sleeveA (288d7bd5-5280-40a2-85a6-3d51830f85e2),PartUsage sleeveB (285423ce-e165-40f6-a0e7-5386ce53fa1b)
+    failureProbability = 0.0
+    failureProbabilityText = 4.2187104494263916E-16
+    exposureTime = 1.5
+    perFlightHourText = 2.8124736329509277E-16
+    meetsIADBudget = true
+    reliability = 1.0
+    basicFailureRate = 0.0001
+    basicMTBF = 20000.0
+
+>> RealFunctions::ToString(TRAS_Example::StayStowedRBD::stayStowed.sleeveA.primaryLock.failureProbability)
+7.499971875070313E-6
+
+>> RealFunctions::ToString(TRAS_Example::StayStowedRBD::stayStowed.sleeveA.secondaryLock.failureProbability)
+7.499971875070313E-6
+
+>> RealFunctions::ToString(TRAS_Example::StayStowedRBD::stayStowed.sleeveA.tertiaryLock.failureProbability)
+3.7499929687587895E-6
+
+>> RealFunctions::ToString(TRAS_Example::StayStowedRBD::stayStowed.sleeveA.failureProbability)
+2.109355224713196E-16
+
+>> TRAS_Example::StayStowedRBD::stayStowed.sleeveA.hasThreeLockLevels
+true
+
+>> TRAS_Example::StayStowedRBD::stayStowed.sleeveB.hasThreeLockLevels
+true
+
+>> TRAS_Example::StayStowedRBD::stayStowed.sleeveA.primaryLock.foundWithinOneFlight
+true
+
+>> TRAS_Example::StayStowedRBD::stayStowed.sleeveA.secondaryLock.foundWithinOneFlight
+true
+
+>> TRAS_Example::StayStowedRBD::stayStowed.sleeveA.tertiaryLock.foundWithinOneFlight
+true
+
+>> TRAS_Example::StayStowedRBD::stayStowedTwoLayer.sleeveA.hasThreeLockLevels
+false
+
+>> TRAS_Example::TRASAnalyses::stayStowedAnalysis.perFlightHourText
+2.8124736329509277E-16

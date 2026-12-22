@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this library, please cite it as below."
+type: software
+title: "RBD for SysML v2: a reliability block diagram library in SysML v2 textual notation"
+version: "1.0.0"
+date-released: "2026-12-22"
+authors:
+  - family-names: Harper
+    given-names: Jacob
+    affiliation: "Department of Systems Engineering, Colorado State University"
+repository-code: "https://github.com/jphcolostate/RBD-for-SysML-v2-CSU"
+url: "https://github.com/jphcolostate/RBD-for-SysML-v2-CSU"
+license: MIT
+abstract: >-
+  A SysML v2 library for series, active parallel, and homogeneous
+  k-out-of-n reliability block diagrams that are evaluated inside the
+  system model. Blocks read their failure rates from the parts they
+  represent, and requirement, analysis, verification, and trade study
+  definitions use the computed probabilities. The repository holds the
+  library, 20 reference cases, a case study on a thrust reverser
+  actuation system, and the files behind the hand calculations. The
+  model was built and evaluated in CATIA Magic Systems of Systems
+  Architect 2026x Refresh1.
+keywords:
+  - SysML v2
+  - reliability block diagram
+  - RBD
+  - reliability
+  - model-based systems engineering
+  - MBSE
+  - CATIA Magic
+  - thrust reverser actuation system
+references:
+  - type: report
+    title: "A SysML v2-Native Reliability Block Diagram Library Demonstrated on a Thrust Reverser Actuation System"
+    authors:
+      - family-names: Harper
+        given-names: Jacob
+    institution:
+      name: "Colorado State University"
+    department: "Department of Systems Engineering"
+    year: 2026
+    notes: "Master of Science project report"
+  - type: thesis
+    title: "Towards a Model-Based Implementation in Technology/Platform Life-Cycle Development Processes Applied to a Thrust Reverser Actuation System (TRAS) Concept"
+    authors:
+      - family-names: Narsinghani
+        given-names: "Jayesh B."
+    institution:
+      name: "Colorado State University"
+    year: 2021
+    url: "https://hdl.handle.net/10217/234210"
+    notes: "Source of the thrust reverser actuation system that the case study adapts"

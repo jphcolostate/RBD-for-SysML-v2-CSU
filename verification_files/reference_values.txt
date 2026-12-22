@@ -1,0 +1,23 @@
+Run 2026-11-17 20:08, Python 3.14.0, mpmath 1.4.1, 80-digit working precision
+
+ID    Under test                            Reference (40 digits)                                Nearest double
+HC01  ExponentialReliability                0.9801986733067553022208141042253088662997           0.9801986733067553
+HC02  ExponentialFailureProbability         0.01980132669324469777918589577469113370029          0.0198013266932447
+HC03  ExponentialFailureProbability         0.000001499998875000562499789062563281234179691      1.4999988750005625e-06
+HC04  MTBFFromRate                          50000.0                                              50000.0
+HC05  SteadyStateAvailability               0.9900990099009900990099009900990099009901           0.9900990099009901
+HC06  ProbabilityPerHour                    0.000001                                             1e-06
+HC07  OneMinusExpOfNegative                 0.0009985011656256745405361623505611799555656        0.0009985011656256746
+HC08  WeibullReliability                    0.9688719943400754269435963586217132630837           0.9688719943400754
+HC09  WeibullFailureProbability             3.374999999999999994304687500000000006407e-18        3.375e-18
+HC10  WeibullMeanLife                       886.2269254527580136490837416705725913988            886.226925452758
+HC11  SeriesReliability                     0.941094                                             0.941094
+HC12  SeriesFailureProbability              0.005989006                                          0.005989006
+HC13  ParallelReliability                   0.994                                                0.994
+HC14  ParallelFailureProbability            0.000000006                                          6e-09
+HC15  KOutOfNReliability                    0.999702                                             0.999702
+HC16  KOutOfNFailureProbability             0.000000000002999998                                 2.999998e-12
+HC17  KOutOfNStructure                      0.0002950471767504472026143912424620680743364        0.00029504717675044723
+HC18  SeriesStructure, ParallelStructure    0.0000000002498125780859665167910437901109320807051  2.498125780859665e-10
+HC19  ReliabilityStructure (exposureTime)   500.0                                                500.0
+HC20  RestorableSeries                      0.9802960494069208901088128614841682188021           0.9802960494069209
